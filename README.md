@@ -1,17 +1,19 @@
 # Grok Builder Demo
 
-A small app-development demo by Zhidan Xie, built to explore Grok for Builders.
+App-development demo by Zhidan Xie (UBTECH Robotics), exploring Grok for Builders.
 
-## What it does
+## Features
+- Grok API chat integration (Python + JavaScript examples)
 - Mobile/web app prototype structure
-- API integration example for Grok models
-- Clean UI components for chat-style applications
+- Clean chat UI components
 
-## Stack
-- JavaScript / React
-- REST API integration
+## Quick start
+```bash
+export XAI_API_KEY=your_key
+python app.py
+```
 
 ## Roadmap
-- Integrate Grok API for real-time responses
-- Add Grok Bot automation
-- Ship a public demo
+- Real-time Grok responses in a mobile app
+- Grok Bot automation for daily tasks
+- Public demo deployment
