@@ -1,0 +1,5 @@
+<!DOCTYPE html><html><head><title>Grok Chat Demo</title></head>
+<body><h1>Grok Builder Demo</h1><div id="chat"></div>
+<input id="msg" placeholder="Ask Grok..."><button onclick="send()">Send</button>
+<script>async function send(){const m=document.getElementById('msg').value;document.getElementById('chat').innerHTML+=`<p>You: ${m}</p>`;}</script>
+</body></html>
